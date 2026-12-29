@@ -94,10 +94,18 @@ Follow this daily routine to keep the streak verified and organized:
 
 ## 📁 Repository Structure
 
+<img src="./assets/structure.svg" alt="NPCI_-POTD Repository Architecture" width="100%" />
+
+<br /><br />
+
+<details>
+<summary><strong>📂 Click to copy plain-text Directory Tree</strong></summary>
+
 ```text
 NPCI_-POTD/
 ├── assets/
-│   └── banner.svg              # Co-branded NPCI x GfG hero banner
+│   ├── banner.svg              # Co-branded NPCI x GfG hero banner
+│   └── structure.svg           # Repository architecture diagram
 ├── Day-01/
 │   ├── README.md               # Problem statement, intuition & complexity
 │   └── solution.*              # Clean accepted implementation
@@ -111,6 +119,8 @@ NPCI_-POTD/
 ├── LICENSE                     # MIT License
 └── README.md                   # Challenge overview & 21-day progress tracker
 ```
+
+</details>
 
 <details>
 <summary><strong>📝 Click to view Daily Solution Note Template</strong></summary>

@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" fill="none">
+  <defs>
+    <!-- Matching dark canvas gradient -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B16"/>
+      <stop offset="50%" stop-color="#0D1629"/>
+      <stop offset="100%" stop-color="#081C1B"/>
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1200" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.40"/>
+      <stop offset="50%" stop-color="#F97316" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <linearGradient id="panelGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0B1324" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <radialGradient id="topGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 90) rotate(25) scale(360 200)">
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#070B16" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="bottomGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 320) rotate(-20) scale(380 220)">
+      <stop offset="0%" stop-color="#2F8D46" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#070B16" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#94A3B8" fill-opacity="0.14"/>
+    </pattern>
+
+    <clipPath id="outerClip">
+      <rect x="4" y="4" width="1192" height="392" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#outerClip)">
+    <!-- Canvas -->
+    <rect x="4" y="4" width="1192" height="392" rx="22" fill="url(#bgGrad)"/>
+    <rect x="4" y="4" width="1192" height="392" fill="url(#dotGrid)"/>
+    <rect x="4" y="4" width="1192" height="392" fill="url(#topGlow)"/>
+    <rect x="4" y="4" width="1192" height="392" fill="url(#bottomGlow)"/>
+
+    <!-- Top Window Bar -->
+    <circle cx="32" cy="33" r="5" fill="#FB923C"/>
+    <circle cx="49" cy="33" r="5" fill="#FACC15"/>
+    <circle cx="66" cy="33" r="5" fill="#34D399"/>
+    <text x="88" y="37.5" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="700">NPCI_-POTD / Architecture</text>
+
+    <rect x="954" y="19" width="210" height="27" rx="13.5" fill="#064E3B" fill-opacity="0.7" stroke="#10B981" stroke-opacity="0.45"/>
+    <circle cx="972" cy="32.5" r="3.5" fill="#34D399"/>
+    <text x="1064" y="36.5" text-anchor="middle" fill="#A7F3D0" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.6">MODULAR 21-DAY LAYOUT</text>
+
+    <line x1="4" y1="58" x2="1196" y2="58" stroke="#1E293B" stroke-width="1.2"/>
+
+    <!-- LEFT PANEL: File Explorer -->
+    <rect x="36" y="78" width="388" height="288" rx="16" fill="url(#panelGrad)" stroke="#334155" stroke-opacity="0.75" stroke-width="1.2"/>
+
+    <text x="58" y="106" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">EXPLORER</text>
+    <rect x="356" y="91" width="48" height="21" rx="10.5" fill="#0F2942" stroke="#38BDF8" stroke-opacity="0.4"/>
+    <text x="380" y="105" text-anchor="middle" fill="#7DD3FC" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">main</text>
+    <line x1="56" y1="119" x2="404" y2="119" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Root Folder -->
+    <rect x="58" y="131" width="14" height="11" rx="2.5" fill="#38BDF8" fill-opacity="0.25" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="80" y="141" fill="#F8FAFC" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="700">NPCI_-POTD/</text>
+
+    <!-- Tree Vertical Guide Lines -->
+    <line x1="65" y1="146" x2="65" y2="338" stroke="#1E293B" stroke-width="1.5"/>
+    <line x1="65" y1="162" x2="77" y2="162" stroke="#1E293B" stroke-width="1.5"/>
+    <line x1="65" y1="212" x2="77" y2="212" stroke="#1E293B" stroke-width="1.5"/>
+    <line x1="65" y1="264" x2="77" y2="264" stroke="#1E293B" stroke-width="1.5"/>
+    <line x1="65" y1="289" x2="77" y2="289" stroke="#1E293B" stroke-width="1.5"/>
+    <line x1="65" y1="314" x2="77" y2="314" stroke="#1E293B" stroke-width="1.5"/>
+    <line x1="65" y1="338" x2="77" y2="338" stroke="#1E293B" stroke-width="1.5"/>
+
+    <!-- assets/ -->
+    <rect x="80" y="155" width="13" height="10" rx="2" fill="#34D399" fill-opacity="0.25" stroke="#34D399" stroke-width="1.2"/>
+    <text x="101" y="164" fill="#E2E8F0" font-family="'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="600">assets/</text>
+    <rect x="358" y="150" width="46" height="18" rx="5" fill="#064E3B" fill-opacity="0.7" stroke="#34D399" stroke-opacity="0.35"/>
+    <text x="381" y="162.5" text-anchor="middle" fill="#6EE7B7" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="700">SVG</text>
+
+    <circle cx="101" cy="184" r="2.5" fill="#34D399"/>
+    <text x="112" y="188" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5">banner.svg &#8226; structure.svg</text>
+
+    <!-- Day-01 ... Day-21 highlighted row -->
+    <rect x="74" y="198" width="334" height="25" rx="7" fill="#F97316" fill-opacity="0.12" stroke="#F97316" stroke-opacity="0.35"/>
+    <rect x="80" y="205" width="13" height="10" rx="2" fill="#FB923C" fill-opacity="0.30" stroke="#FB923C" stroke-width="1.2"/>
+    <text x="101" y="214.5" fill="#FDBA74" font-family="'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="700">Day-01/ &#8594; Day-21/</text>
+    <rect x="358" y="201" width="46" height="18" rx="5" fill="#7C2D12" fill-opacity="0.8" stroke="#FB923C" stroke-opacity="0.45"/>
+    <text x="381" y="213.5" text-anchor="middle" fill="#FED7AA" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="700">21x</text>
+
+    <circle cx="101" cy="236" r="2.5" fill="#FB923C"/>
+    <text x="112" y="240" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5">README.md &#8226; solution.*</text>
+
+    <!-- Config & Root files -->
+    <rect x="81" y="257" width="10" height="12" rx="2" fill="#475569" fill-opacity="0.35" stroke="#64748B" stroke-width="1.1"/>
+    <text x="101" y="267" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, monospace" font-size="12">.editorconfig</text>
+
+    <rect x="81" y="282" width="10" height="12" rx="2" fill="#475569" fill-opacity="0.35" stroke="#64748B" stroke-width="1.1"/>
+    <text x="101" y="292" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, monospace" font-size="12">.gitattributes &#8226; .gitignore</text>
+
+    <rect x="81" y="307" width="10" height="12" rx="2" fill="#38BDF8" fill-opacity="0.22" stroke="#38BDF8" stroke-width="1.1"/>
+    <text x="101" y="317" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, monospace" font-size="12">LICENSE</text>
+    <rect x="358" y="303" width="46" height="18" rx="5" fill="#0F2942" stroke="#38BDF8" stroke-opacity="0.35"/>
+    <text x="381" y="315.5" text-anchor="middle" fill="#7DD3FC" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="700">MIT</text>
+
+    <rect x="81" y="331" width="10" height="12" rx="2" fill="#34D399" fill-opacity="0.28" stroke="#34D399" stroke-width="1.1"/>
+    <text x="101" y="341" fill="#F8FAFC" font-family="'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="700">README.md</text>
+    <rect x="358" y="328" width="46" height="18" rx="5" fill="#064E3B" fill-opacity="0.7" stroke="#34D399" stroke-opacity="0.4"/>
+    <text x="381" y="340.5" text-anchor="middle" fill="#6EE7B7" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="700">HUB</text>
+
+    <!-- RIGHT TOP CARD: Daily Challenge Modules -->
+    <rect x="448" y="78" width="716" height="134" rx="16" fill="url(#panelGrad)" stroke="#334155" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="448" y="96" width="4" height="98" rx="2" fill="#F97316"/>
+
+    <rect x="472" y="93" width="60" height="24" rx="7" fill="#7C2D12" fill-opacity="0.65" stroke="#FB923C" stroke-opacity="0.5"/>
+    <text x="502" y="109" text-anchor="middle" fill="#FED7AA" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700">01&#8594;21</text>
+    <text x="544" y="110" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Daily Challenge Folders (Day-01/ &#8594; Day-21/)</text>
+
+    <rect x="1024" y="93" width="118" height="24" rx="12" fill="#1E293B" stroke="#FB923C" stroke-opacity="0.35"/>
+    <text x="1083" y="108.5" text-anchor="middle" fill="#FDBA74" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.6">CORE WORKSPACE</text>
+
+    <!-- Sub-card A -->
+    <rect x="472" y="131" width="328" height="64" rx="10" fill="#070D1A" stroke="#1E293B" stroke-width="1.2"/>
+    <text x="488" y="155" fill="#38BDF8" font-family="'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="700">README.md <tspan fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="600">&#8212; Problem Notes</tspan></text>
+    <text x="488" y="177" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12">GfG link, intuition, edge cases &amp; O(T) / O(S)</text>
+
+    <!-- Sub-card B -->
+    <rect x="814" y="131" width="328" height="64" rx="10" fill="#070D1A" stroke="#1E293B" stroke-width="1.2"/>
+    <text x="830" y="155" fill="#34D399" font-family="'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="700">solution.* <tspan fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="600">&#8212; Accepted Code</tspan></text>
+    <text x="830" y="177" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12">Clean C++, Java, or Python implementation</text>
+
+    <!-- RIGHT BOTTOM-LEFT CARD: Visual Assets -->
+    <rect x="448" y="228" width="348" height="138" rx="16" fill="url(#panelGrad)" stroke="#334155" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="448" y="246" width="4" height="102" rx="2" fill="#34D399"/>
+
+    <rect x="472" y="244" width="66" height="24" rx="7" fill="#064E3B" fill-opacity="0.7" stroke="#34D399" stroke-opacity="0.45"/>
+    <text x="505" y="260" text-anchor="middle" fill="#A7F3D0" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700">assets/</text>
+    <text x="548" y="261" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">Visual Assets</text>
+
+    <circle cx="478" cy="294" r="3.5" fill="#34D399"/>
+    <text x="490" y="298" fill="#E2E8F0" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="600">banner.svg <tspan fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="400">&#8212; NPCI &#215; GfG hero card</tspan></text>
+
+    <circle cx="478" cy="321" r="3.5" fill="#38BDF8"/>
+    <text x="490" y="325" fill="#E2E8F0" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="600">structure.svg <tspan fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="400">&#8212; Architecture blueprint</tspan></text>
+
+    <text x="472" y="350" fill="#64748B" font-family="'SFMono-Regular', Consolas, monospace" font-size="11">Dark-mode native &#8226; Zero external deps</text>
+
+    <!-- RIGHT BOTTOM-RIGHT CARD: Config & Docs Hub -->
+    <rect x="816" y="228" width="348" height="138" rx="16" fill="url(#panelGrad)" stroke="#334155" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="816" y="246" width="4" height="102" rx="2" fill="#38BDF8"/>
+
+    <rect x="840" y="244" width="48" height="24" rx="7" fill="#0F2942" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <text x="864" y="260" text-anchor="middle" fill="#7DD3FC" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700">root</text>
+    <text x="898" y="261" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">Config &amp; Root Hub</text>
+
+    <circle cx="846" cy="294" r="3.5" fill="#38BDF8"/>
+    <text x="858" y="298" fill="#E2E8F0" font-family="'SFMono-Regular', Consolas, monospace" font-size="12">.gitignore &#38; .gitattributes</text>
+
+    <circle cx="846" cy="321" r="3.5" fill="#A78BFA"/>
+    <text x="858" y="325" fill="#E2E8F0" font-family="'SFMono-Regular', Consolas, monospace" font-size="12">.editorconfig &#38; LICENSE <tspan fill="#64748B">(MIT)</tspan></text>
+
+    <circle cx="846" cy="348" r="3.5" fill="#FB923C"/>
+    <text x="858" y="352" fill="#E2E8F0" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700">README.md <tspan fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="400">&#8212; 21-day tracker hub</tspan></text>
+  </g>
+
+  <!-- Outer Crisp Border -->
+  <rect x="4" y="4" width="1192" height="392" rx="22" stroke="url(#borderGrad)" stroke-width="1.5"/>
+</svg>
