@@ -114,6 +114,10 @@ NPCI_-POTD/
 ├── Day-21/
 │   ├── README.md
 │   └── solution.*
+├── .editorconfig               # Consistent editor formatting & UTF-8 rules
+├── .gitattributes              # Cross-platform LF/CRLF line-ending normalization
+├── .gitignore                  # Ignores compiled binaries, caches & IDE clutter
+├── LICENSE                     # MIT License
 └── README.md                   # Challenge overview & 21-day progress tracker
 ```
 

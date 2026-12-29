@@ -1,0 +1,43 @@
+# Compiled binaries & object files (C / C++)
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+a.out
+tempCodeRunnerFile.*
+
+# Java bytecode & packages
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Local competitive programming I/O scratch files
+input.txt
+output.txt
+error.txt
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
