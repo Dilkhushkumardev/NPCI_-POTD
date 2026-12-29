@@ -9,16 +9,7 @@
 **Building daily Data Structures & Algorithms consistency through the GeeksforGeeks Problem of the Day, powered by NPCI.**
 
 <p>
-  <a href="https://www.geeksforgeeks.org/problem-of-the-day">
-    <img src="https://img.shields.io/badge/GFG_POTD-21_Days_Challenge-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GFG POTD 21 Days Challenge" />
-  </a>
-  <a href="https://www.npci.org.in/">
-    <img src="https://img.shields.io/badge/Powered_By-NPCI-0B3D91?style=for-the-badge&logo=lightning&logoColor=FF8C00" alt="Powered By NPCI" />
-  </a>
-  <img src="https://img.shields.io/badge/%23GeekStreak-%23NPCI-FF6F00?style=for-the-badge" alt="#GeekStreak #NPCI" />
-  <a href="https://github.com/Dilkhushkumardev">
-    <img src="https://img.shields.io/badge/Maintainer-Dilkhushkumardev-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Maintainer Dilkhushkumardev" />
-  </a>
+  <a href="https://www.geeksforgeeks.org/problem-of-the-day"><img src="https://img.shields.io/badge/GFG_POTD-21_Days-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GFG POTD 21 Days" /></a>&nbsp;<a href="https://www.npci.org.in/"><img src="https://img.shields.io/badge/Powered_By-NPCI-0B3D91?style=for-the-badge&logo=lightning&logoColor=FF8C00" alt="Powered By NPCI" /></a>&nbsp;<img src="https://img.shields.io/badge/%23GeekStreak-%23NPCI-FF6F00?style=for-the-badge" alt="#GeekStreak #NPCI" />&nbsp;<a href="https://github.com/Dilkhushkumardev"><img src="https://img.shields.io/badge/By-Dilkhushkumardev-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Dilkhushkumardev" /></a>
 </p>
 
 <p>
@@ -143,7 +134,7 @@ Briefly explain the core observation, data structure chosen, and edge cases hand
 
 ---
 
-## 🛠️ Languages and Resources
+## 🔧 Languages and Resources
 
 <p>
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
