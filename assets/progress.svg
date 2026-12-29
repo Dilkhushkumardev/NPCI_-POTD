@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 216" width="1200" height="216" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B16"/>
+      <stop offset="50%" stop-color="#0D1629"/>
+      <stop offset="100%" stop-color="#081C1B"/>
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1200" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.40"/>
+      <stop offset="50%" stop-color="#34D399" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#FB923C" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <linearGradient id="barGrad" x1="36" y1="0" x2="590" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22C55E"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#FB923C"/>
+    </linearGradient>
+
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#94A3B8" fill-opacity="0.14"/>
+    </pattern>
+
+    <clipPath id="outerClip">
+      <rect x="4" y="4" width="1192" height="208" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#outerClip)">
+    <rect x="4" y="4" width="1192" height="208" rx="20" fill="url(#bgGrad)"/>
+    <rect x="4" y="4" width="1192" height="208" fill="url(#dotGrid)"/>
+
+    <!-- LEFT SIDE: Telemetry & Progress Bar -->
+    <text x="36" y="38" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">CHALLENGE TELEMETRY</text>
+
+    <rect x="458" y="21" width="132" height="24" rx="12" fill="#064E3B" fill-opacity="0.8" stroke="#10B981" stroke-opacity="0.5"/>
+    <circle cx="474" cy="33" r="3.5" fill="#34D399"/>
+    <text x="530" y="37" text-anchor="middle" fill="#A7F3D0" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">DAY 01 ACTIVE</text>
+
+    <text x="36" y="84" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="34" font-weight="800">1 <tspan fill="#64748B" font-size="22" font-weight="600">/ 21</tspan> <tspan fill="#CBD5E1" font-size="15" font-weight="500">Problems Solved</tspan></text>
+    <text x="590" y="84" text-anchor="end" fill="#34D399" font-family="'SFMono-Regular', Consolas, monospace" font-size="20" font-weight="800">4.8%</text>
+
+    <!-- Progress bar -->
+    <rect x="36" y="102" width="554" height="14" rx="7" fill="#1E293B"/>
+    <rect x="36" y="102" width="36" height="14" rx="7" fill="url(#barGrad)"/>
+
+    <!-- 3 Mini Metric Cards -->
+    <rect x="36" y="134" width="174" height="54" rx="10" fill="#0F172A" fill-opacity="0.9" stroke="#334155" stroke-opacity="0.75"/>
+    <text x="52" y="153" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="700" letter-spacing="1">STREAK</text>
+    <text x="52" y="176" fill="#FDBA74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700">1 Day Active</text>
+
+    <rect x="226" y="134" width="174" height="54" rx="10" fill="#0F172A" fill-opacity="0.9" stroke="#334155" stroke-opacity="0.75"/>
+    <text x="242" y="153" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="700" letter-spacing="1">DIFFICULTY</text>
+    <text x="242" y="176" fill="#E2E8F0" font-family="'SFMono-Regular', Consolas, monospace" font-size="14" font-weight="700"><tspan fill="#4ADE80">1E</tspan> &#8226; <tspan fill="#FACC15">0M</tspan> &#8226; <tspan fill="#F87171">0H</tspan></text>
+
+    <rect x="416" y="134" width="174" height="54" rx="10" fill="#0F172A" fill-opacity="0.9" stroke="#334155" stroke-opacity="0.75"/>
+    <text x="432" y="153" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="700" letter-spacing="1">LAST SOLVED</text>
+    <text x="432" y="176" fill="#7DD3FC" font-family="'SFMono-Regular', Consolas, monospace" font-size="14.5" font-weight="700">29 Dec 2026</text>
+
+    <!-- Divider -->
+    <line x1="619" y1="22" x2="619" y2="194" stroke="#1E293B" stroke-width="1.5"/>
+
+    <!-- RIGHT SIDE: 21-Day Completion Matrix (7 x 3) -->
+    <text x="648" y="38" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">21-DAY COMPLETION GRID</text>
+    <rect x="1032" y="27" width="10" height="10" rx="2.5" fill="#16A34A" stroke="#4ADE80"/>
+    <text x="1048" y="36" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">Solved</text>
+    <rect x="1096" y="27" width="10" height="10" rx="2.5" fill="#0F172A" stroke="#334155"/>
+    <text x="1112" y="36" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">Pending</text>
+
+    <!-- Row 1: Days 01-07 -->
+    <rect x="648" y="56" width="64" height="38" rx="8" fill="#16A34A" stroke="#4ADE80" stroke-width="1.5"/>
+    <text x="680" y="80" text-anchor="middle" fill="#FFFFFF" font-family="'SFMono-Regular', Consolas, monospace" font-size="13.5" font-weight="800">01</text>
+
+    <rect x="723" y="56" width="64" height="38" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="755" y="80" text-anchor="middle" fill="#64748B" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="600">02</text>
+
+    <rect x="798" y="56" width="64" height="38" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="830" y="80" text-anchor="middle" fill="#64748B" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="600">03</text>
+
+    <rect x="873" y="56" width="64" height="38" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="905" y="80" text-anchor="middle" fill="#64748B" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="600">04</text>
+
+    <rect x="948" y="56" width="64" height="38" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="980" y="80" text-anchor="middle" fill="#64748B" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="600">05</text>
+
+    <rect x="1023" y="56" width="64" height="38" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="1055" y="80" text-anchor="middle" fill="#64748B" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="600">06</text>
+
+    <rect x="1098" y="56" width="64" height="38" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="1130" y="80" text-anchor="middle" fill="#64748B" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="600">07</text>
+
+    <!-- Row 2: Days 08-14 -->
+    <rect x="648" y="103" width="64" height="38" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="680" y="127" text-anchor="middle" fill="#64748B" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="600">08</text>
+
+    <rect x="723" y="103" width="64" height="38" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="755" y="127" text-anchor="middle" fill="#64748B" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="600">09</text>
+
+    <rect x="798" y="103" width="64" height="38" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="830" y="127" text-anchor="middle" fill="#64748B" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="600">10</text>
+
+    <rect x="873" y="103" width="64" height="38" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="905" y="127" text-anchor="middle" fill="#64748B" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="600">11</text>
+
+    <rect x="948" y="103" width="64" height="38" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="980" y="127" text-anchor="middle" fill="#64748B" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="600">12</text>
+
+    <rect x="1023" y="103" width="64" height="38" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="1055" y="127" text-anchor="middle" fill="#64748B" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="600">13</text>
+
+    <rect x="1098" y="103" width="64" height="38" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="1130" y="127" text-anchor="middle" fill="#64748B" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="600">14</text>
+
+    <!-- Row 3: Days 15-21 -->
+    <rect x="648" y="150" width="64" height="38" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="680" y="174" text-anchor="middle" fill="#64748B" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="600">15</text>
+
+    <rect x="723" y="150" width="64" height="38" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="755" y="174" text-anchor="middle" fill="#64748B" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="600">16</text>
+
+    <rect x="798" y="150" width="64" height="38" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="830" y="174" text-anchor="middle" fill="#64748B" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="600">17</text>
+
+    <rect x="873" y="150" width="64" height="38" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="905" y="174" text-anchor="middle" fill="#64748B" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="600">18</text>
+
+    <rect x="948" y="150" width="64" height="38" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="980" y="174" text-anchor="middle" fill="#64748B" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="600">19</text>
+
+    <rect x="1023" y="150" width="64" height="38" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="1055" y="174" text-anchor="middle" fill="#64748B" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="600">20</text>
+
+    <rect x="1098" y="150" width="64" height="38" rx="8" fill="#1E1B18" stroke="#F97316" stroke-opacity="0.55"/>
+    <text x="1130" y="174" text-anchor="middle" fill="#FDBA74" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="700">21</text>
+  </g>
+
+  <rect x="4" y="4" width="1192" height="208" rx="20" stroke="url(#borderGrad)" stroke-width="1.5"/>
+</svg>

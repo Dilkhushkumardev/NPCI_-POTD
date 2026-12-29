@@ -52,19 +52,15 @@ Every day features a curated **Problem of the Day (POTD)** on GeeksforGeeks cove
 
 ## ✅ Challenge Workflow
 
-Follow this daily routine to keep the streak verified and organized:
-
-1. **Solve Daily POTD** — Head to the [GeeksforGeeks Problem of the Day](https://www.geeksforgeeks.org/problem-of-the-day) and solve today's problem.
-2. **Capture Proof** — Take a screenshot of your **Accepted / All Test Cases Passed** submission.
-3. **Commit Solution** — Add the code and complexity notes to this repository and update the tracker below.
-4. **Share Progress** — Post your daily update on **LinkedIn** or **X** tagging **@GeeksforGeeks** and **@NPCI** with **`#geekstreak`** and **`#npci`**.
-5. **Complete 21 Days** — Maintain the consecutive streak through **Day 21** and submit the official streak completion reflection.
+<img src="./assets/workflow.svg" alt="5-Step Daily POTD Challenge Workflow" width="100%" />
 
 ---
 
 ## 📊 21-Day POTD Tracker
 
-> Update each row as you solve the daily problem (`⏳ Pending` → `✅ Solved`).
+<img src="./assets/progress.svg" alt="21-Day POTD Challenge Telemetry and Completion Grid" width="100%" />
+
+<br /><br />
 
 | Day | Date | Problem Name | Difficulty | Topic / Pattern | Solution | Status |
 | :-: | :-: | :--- | :-: | :--- | :-: | :-: |
@@ -100,21 +96,36 @@ Follow this daily routine to keep the streak verified and organized:
 
 ## 🔧 Languages and Resources
 
-<p>
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-</p>
-
-- 🧩 **GeeksforGeeks POTD:** [geeksforgeeks.org/problem-of-the-day](https://www.geeksforgeeks.org/problem-of-the-day)
-- 🏛️ **NPCI Official Portal:** [npci.org.in](https://www.npci.org.in/)
-- 🔗 **Repository:** [Dilkhushkumardev/NPCI_-POTD](https://github.com/Dilkhushkumardev/NPCI_-POTD)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💻 Languages &amp; DSA Focus</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />&nbsp;<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />&nbsp;<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+      </p>
+      <p>
+        Focused on clean, production-grade implementations across <strong>Hashing</strong>, <strong>Arrays</strong>, <strong>Strings</strong>, <strong>Trees</strong>, <strong>Graphs</strong>, and <strong>Dynamic Programming</strong>.
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌐 Official Portals &amp; Links</h3>
+      <ul>
+        <li>🧩 <strong>Daily Problem:</strong> <a href="https://www.geeksforgeeks.org/problem-of-the-day">GeeksforGeeks POTD</a></li>
+        <li>🏛️ <strong>Challenge Partner:</strong> <a href="https://www.npci.org.in/">NPCI Official Portal</a></li>
+        <li>🔗 <strong>Source Repo:</strong> <a href="https://github.com/Dilkhushkumardev/NPCI_-POTD">Dilkhushkumardev/NPCI_-POTD</a></li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
 <div align="center">
 
-Made with consistency for **#GeekStreak × #NPCI** by [**Dilkhush Kumar**](https://github.com/Dilkhushkumardev) ⚡  
-*If this repository helps you stay consistent, consider giving it a ⭐!*
+<p>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-38BDF8?style=for-the-badge" alt="MIT License" /></a>&nbsp;<a href="#-21-day-potd-tracker"><img src="https://img.shields.io/badge/Solved-1%20%2F%2021-22C55E?style=for-the-badge" alt="Solved 1 of 21" /></a>&nbsp;<a href="https://github.com/Dilkhushkumardev/NPCI_-POTD"><img src="https://img.shields.io/badge/Star_Repo-Support-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="Star Repo" /></a>
+</p>
+
+Made with consistency for **#GeekStreak × #NPCI** by [**Dilkhush Kumar**](https://github.com/Dilkhushkumardev) ⚡
 
 </div>

@@ -84,7 +84,7 @@
     <text x="381" y="162.5" text-anchor="middle" fill="#6EE7B7" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="700">SVG</text>
 
     <circle cx="101" cy="184" r="2.5" fill="#34D399"/>
-    <text x="112" y="188" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5">banner.svg &#8226; structure.svg</text>
+    <text x="112" y="188" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5">banner.svg &#8226; progress.svg (+2)</text>
 
     <!-- Day-01 ... Day-21 highlighted row -->
     <rect x="74" y="198" width="334" height="25" rx="7" fill="#F97316" fill-opacity="0.12" stroke="#F97316" stroke-opacity="0.35"/>
@@ -143,10 +143,10 @@
     <text x="548" y="261" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">Visual Assets</text>
 
     <circle cx="478" cy="294" r="3.5" fill="#34D399"/>
-    <text x="490" y="298" fill="#E2E8F0" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="600">banner.svg <tspan fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="400">&#8212; NPCI &#215; GfG hero card</tspan></text>
+    <text x="490" y="298" fill="#E2E8F0" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="600">banner &amp; structure <tspan fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="400">&#8212; Hero &amp; Layout</tspan></text>
 
     <circle cx="478" cy="321" r="3.5" fill="#38BDF8"/>
-    <text x="490" y="325" fill="#E2E8F0" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="600">structure.svg <tspan fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="400">&#8212; Architecture blueprint</tspan></text>
+    <text x="490" y="325" fill="#E2E8F0" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="600">workflow &amp; progress <tspan fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="400">&#8212; Live Cards</tspan></text>
 
     <text x="472" y="350" fill="#64748B" font-family="'SFMono-Regular', Consolas, monospace" font-size="11">Dark-mode native &#8226; Zero external deps</text>
 
