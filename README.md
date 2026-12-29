@@ -68,7 +68,7 @@ Follow this daily routine to keep the streak verified and organized:
 
 | Day | Date | Problem Name | Difficulty | Topic / Pattern | Solution | Status |
 | :-: | :-: | :--- | :-: | :--- | :-: | :-: |
-| **01** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳ Pending |
+| **01** | `29 Dec 2026` | [Minimum Subsets with Distinct](https://www.geeksforgeeks.org/problems/minimum-subsets-with-distinct-elements/1) | `Easy` | Hashing / Frequency Map | [Java](./Day-01/solution.java) · [Notes](./Day-01/README.md) | ✅ Solved |
 | **02** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳ Pending |
 | **03** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳ Pending |
 | **04** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳ Pending |
