@@ -96,52 +96,6 @@ Follow this daily routine to keep the streak verified and organized:
 
 <img src="./assets/structure.svg" alt="NPCI_-POTD Repository Architecture" width="100%" />
 
-<br /><br />
-
-<details>
-<summary><strong>📂 Click to copy plain-text Directory Tree</strong></summary>
-
-```text
-NPCI_-POTD/
-├── assets/
-│   ├── banner.svg              # Co-branded NPCI x GfG hero banner
-│   └── structure.svg           # Repository architecture diagram
-├── Day-01/
-│   ├── README.md               # Problem statement, intuition & complexity
-│   └── solution.*              # Clean accepted implementation
-├── ...
-├── Day-21/
-│   ├── README.md
-│   └── solution.*
-├── .editorconfig               # Consistent editor formatting & UTF-8 rules
-├── .gitattributes              # Cross-platform LF/CRLF line-ending normalization
-├── .gitignore                  # Ignores compiled binaries, caches & IDE clutter
-├── LICENSE                     # MIT License
-└── README.md                   # Challenge overview & 21-day progress tracker
-```
-
-</details>
-
-<details>
-<summary><strong>📝 Click to view Daily Solution Note Template</strong></summary>
-
-```markdown
-# Day XX — <Problem Title>
-
-- **Platform:** GeeksforGeeks POTD (NPCI × GfG)
-- **Difficulty:** Easy / Medium / Hard
-- **Problem Link:** [Solve on GfG](https://www.geeksforgeeks.org/problem-of-the-day)
-
-## 💡 Intuition & Approach
-Briefly explain the core observation, data structure chosen, and edge cases handled.
-
-## ⏱️ Complexity Analysis
-- **Time Complexity:** `O(...)`
-- **Space Complexity:** `O(...)`
-```
-
-</details>
-
 ---
 
 ## 🔧 Languages and Resources
