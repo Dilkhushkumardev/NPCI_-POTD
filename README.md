@@ -68,27 +68,27 @@ Follow this daily routine to keep the streak verified and organized:
 
 | Day | Date | Problem Name | Difficulty | Topic / Pattern | Solution | Status |
 | :-: | :-: | :--- | :-: | :--- | :-: | :-: |
-| **01** | `29 Dec 2026` | [Minimum Subsets with Distinct](https://www.geeksforgeeks.org/problems/minimum-subsets-with-distinct-elements/1) | `Easy` | Hashing / Frequency Map | [Java](./Day-01/solution.java) · [Notes](./Day-01/README.md) | ✅ Solved |
-| **02** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳ Pending |
-| **03** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳ Pending |
-| **04** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳ Pending |
-| **05** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳ Pending |
-| **06** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳ Pending |
-| **07** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳ Pending |
-| **08** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳ Pending |
-| **09** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳ Pending |
-| **10** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳ Pending |
-| **11** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳ Pending |
-| **12** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳ Pending |
-| **13** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳ Pending |
-| **14** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳ Pending |
-| **15** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳ Pending |
-| **16** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳ Pending |
-| **17** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳ Pending |
-| **18** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳ Pending |
-| **19** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳ Pending |
-| **20** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳ Pending |
-| **21** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳ Pending |
+| **01** | `2026-12-29` | [Minimum Subsets with Distinct](https://www.geeksforgeeks.org/problems/minimum-subsets-with-distinct-elements/1) | `Easy` | Hashing / Frequency Map | [Java](./Day-01/solution.java)&nbsp;·&nbsp;[Notes](./Day-01/README.md) | ✅&nbsp;Solved |
+| **02** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳&nbsp;Pending |
+| **03** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳&nbsp;Pending |
+| **04** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳&nbsp;Pending |
+| **05** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳&nbsp;Pending |
+| **06** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳&nbsp;Pending |
+| **07** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳&nbsp;Pending |
+| **08** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳&nbsp;Pending |
+| **09** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳&nbsp;Pending |
+| **10** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳&nbsp;Pending |
+| **11** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳&nbsp;Pending |
+| **12** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳&nbsp;Pending |
+| **13** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳&nbsp;Pending |
+| **14** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳&nbsp;Pending |
+| **15** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳&nbsp;Pending |
+| **16** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳&nbsp;Pending |
+| **17** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳&nbsp;Pending |
+| **18** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳&nbsp;Pending |
+| **19** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳&nbsp;Pending |
+| **20** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳&nbsp;Pending |
+| **21** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳&nbsp;Pending |
 
 ---
 
