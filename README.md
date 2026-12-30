@@ -65,7 +65,7 @@ Every day features a curated **Problem of the Day (POTD)** on GeeksforGeeks cove
 | Day | Date | Problem Name | Difficulty | Topic / Pattern | Solution | Status |
 | :-: | :-: | :--- | :-: | :--- | :-: | :-: |
 | **01** | <code>29&nbsp;Dec</code> | [Minimum Subsets with Distinct](https://www.geeksforgeeks.org/problems/minimum-subsets-with-distinct-elements/1) | `Easy` | Hashing / Frequency Map | [Java](./Day-01/solution.java)&nbsp;·&nbsp;[Notes](./Day-01/README.md) | ✅&nbsp;Solved |
-| **02** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳&nbsp;Pending |
+| **02** | <code>30&nbsp;Dec</code> | [Bridge and Torch](https://www.geeksforgeeks.org/problems/bridge-and-torch--170647/1) | `Medium` | Greedy / Sorting / DP | [Java](./Day-02/solution.java)&nbsp;·&nbsp;[Notes](./Day-02/README.md) | ✅&nbsp;Solved |
 | **03** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳&nbsp;Pending |
 | **04** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳&nbsp;Pending |
 | **05** | `—` | *Upcoming POTD* | `—` | `—` | `—` | ⏳&nbsp;Pending |
@@ -123,7 +123,7 @@ Every day features a curated **Problem of the Day (POTD)** on GeeksforGeeks cove
 <div align="center">
 
 <p>
-  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-38BDF8?style=for-the-badge" alt="MIT License" /></a>&nbsp;<a href="#-21-day-potd-tracker"><img src="https://img.shields.io/badge/Solved-1%20%2F%2021-22C55E?style=for-the-badge" alt="Solved 1 of 21" /></a>&nbsp;<a href="https://github.com/Dilkhushkumardev/NPCI_-POTD"><img src="https://img.shields.io/badge/Star_Repo-Support-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="Star Repo" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-38BDF8?style=for-the-badge" alt="MIT License" /></a>&nbsp;<a href="#-21-day-potd-tracker"><img src="https://img.shields.io/badge/Solved-2%20%2F%2021-22C55E?style=for-the-badge" alt="Solved 2 of 21" /></a>&nbsp;<a href="https://github.com/Dilkhushkumardev/NPCI_-POTD"><img src="https://img.shields.io/badge/Star_Repo-Support-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="Star Repo" /></a>
 </p>
 
 Made with consistency for **#GeekStreak × #NPCI** by [**Dilkhush Kumar**](https://github.com/Dilkhushkumardev) ⚡
